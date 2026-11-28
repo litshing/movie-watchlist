@@ -1,0 +1,14 @@
+# your real list — never committed
+movies.json
+
+# local noise
+*.bak*
+*.log
+*.err
+shots/
+backups/
+versions/
+dist/
+.venv/
+__pycache__/
+.DS_Store

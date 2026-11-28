@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Spirited Away",
+    "note": "",
+    "posterUrl": "",
+    "watched": true,
+    "categories": [
+      "Asian",
+      "Fantasy",
+      "Family"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Parasite",
+    "note": "",
+    "posterUrl": "",
+    "watched": true,
+    "categories": [
+      "Asian",
+      "Drama",
+      "Thriller"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Everything Everywhere All at Once",
+    "note": "",
+    "posterUrl": "",
+    "watched": false,
+    "categories": [
+      "English",
+      "Sci-Fi",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Arrival",
+    "note": "",
+    "posterUrl": "",
+    "watched": false,
+    "categories": [
+      "English",
+      "Sci-Fi",
+      "Drama"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "The Grand Budapest Hotel",
+    "note": "",
+    "posterUrl": "",
+    "watched": true,
+    "categories": [
+      "English",
+      "Comedy",
+      "Drama"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Your Name",
+    "note": "",
+    "posterUrl": "",
+    "watched": false,
+    "categories": [
+      "Asian",
+      "Cartoon",
+      "Romance"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Mad Max: Fury Road",
+    "note": "",
+    "posterUrl": "",
+    "watched": true,
+    "categories": [
+      "English",
+      "Action",
+      "Adventure"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Paddington 2",
+    "note": "",
+    "posterUrl": "",
+    "watched": false,
+    "categories": [
+      "English",
+      "Comedy",
+      "Family"
+    ]
+  }
+]
