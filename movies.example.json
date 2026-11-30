@@ -1,98 +1,42 @@
 [
   {
     "id": 1,
-    "name": "Spirited Away",
-    "note": "",
-    "posterUrl": "",
-    "watched": true,
-    "categories": [
-      "Asian",
-      "Fantasy",
-      "Family"
-    ]
-  },
-  {
-    "id": 2,
-    "name": "Parasite",
-    "note": "",
-    "posterUrl": "",
-    "watched": true,
-    "categories": [
-      "Asian",
-      "Drama",
-      "Thriller"
-    ]
-  },
-  {
-    "id": 3,
-    "name": "Everything Everywhere All at Once",
-    "note": "",
+    "name": "Inception (2010)",
+    "note": "date night",
     "posterUrl": "",
     "watched": false,
-    "categories": [
-      "English",
-      "Sci-Fi",
-      "Comedy"
-    ]
-  },
-  {
-    "id": 4,
-    "name": "Arrival",
-    "note": "",
-    "posterUrl": "",
-    "watched": false,
-    "categories": [
-      "English",
-      "Sci-Fi",
-      "Drama"
-    ]
-  },
-  {
-    "id": 5,
-    "name": "The Grand Budapest Hotel",
-    "note": "",
-    "posterUrl": "",
-    "watched": true,
-    "categories": [
-      "English",
-      "Comedy",
-      "Drama"
-    ]
-  },
-  {
-    "id": 6,
-    "name": "Your Name",
-    "note": "",
-    "posterUrl": "",
-    "watched": false,
-    "categories": [
-      "Asian",
-      "Cartoon",
-      "Romance"
-    ]
-  },
-  {
-    "id": 7,
-    "name": "Mad Max: Fury Road",
-    "note": "",
-    "posterUrl": "",
-    "watched": true,
     "categories": [
       "English",
       "Action",
-      "Adventure"
-    ]
+      "Sci-Fi"
+    ],
+    "addedAt": "2026-11-28T20:00:00Z",
+    "updatedAt": "2026-11-28T20:00:00Z",
+    "rating": 0,
+    "review": "",
+    "runtime": 148,
+    "trailerKey": "",
+    "addedBy": "Sam"
   },
   {
-    "id": 8,
-    "name": "Paddington 2",
-    "note": "",
+    "id": 2,
+    "name": "Spirited Away (2001)",
+    "note": "rewatch",
     "posterUrl": "",
-    "watched": false,
+    "watched": true,
     "categories": [
-      "English",
-      "Comedy",
-      "Family"
-    ]
+      "Asian",
+      "Cartoon",
+      "Family",
+      "Fantasy"
+    ],
+    "addedAt": "2026-11-20T19:00:00Z",
+    "updatedAt": "2026-11-22T21:30:00Z",
+    "rating": 5,
+    "review": "Still perfect.",
+    "runtime": 125,
+    "trailerKey": "",
+    "addedBy": "Alex",
+    "watchedAt": "2026-11-22T21:30:00Z"
   }
 ]
