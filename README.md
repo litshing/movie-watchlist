@@ -4,7 +4,9 @@ A private, two-person movie wishlist that lives on your own machine. One HTML
 file, one small Flask server, no accounts, no cloud, no database — the whole
 list is a single `movies.json` you can read, back up, or move.
 
-![demo](docs/demo.gif)
+![Screenshot of the watchlist](docs/screenshot.png?v=2)
+
+![Demo: grid, film detail, deck view](docs/demo.gif?v=2)
 
 ## What it does
 
